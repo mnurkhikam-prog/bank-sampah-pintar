@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-primary: #10b981;
+  --color-brand-secondary: #059669;
+  --color-brand-accent: #34d399;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f0fdf4] text-slate-900 font-sans;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-white rounded-[24px] border border-[#d1fae5] shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] p-6 transition-transform duration-200;
+  }
+
+  .eco-gradient {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  }
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

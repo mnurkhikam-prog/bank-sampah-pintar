@@ -1,0 +1,8 @@
+{
+  "name": "Bank Sampah Pintar",
+  "description": "Aplikasi pengelolaan sampah modern untuk menukarkan sampah menjadi poin dan hadiah menarik.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
